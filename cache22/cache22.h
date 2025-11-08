@@ -15,6 +15,8 @@
 #include <errno.h>
 #include <stddef.h>
 #include <stdarg.h>
+#pragma GCC diagnostic ignored "-Wunused-result"
+#pragma GCC diagnostic push
 //anything between 0 65535
 #define PORT "2004"
 #define HOST  "127.0.0.1"
